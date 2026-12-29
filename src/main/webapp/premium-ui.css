@@ -70,3 +70,45 @@ html[data-theme="dark"] .hero-panel { box-shadow: 0 24px 70px #0005; }
     transition-duration: .01ms !important;
   }
 }
+
+/* WINTER WONDERLAND — deep red seasonal skin + animated snowfall */
+:root{--ink:#fff7f4;--muted:#f0c9c9;--paper:#8f1024;--line:#bd5260;--brand:#ffd8d5;--brand2:#fff;--shadow:0 18px 55px #38000b55}
+html,body{min-height:100%}
+body{color:#fff8f6;background:radial-gradient(ellipse at 12% 8%,#c33c4b 0,transparent 38%),radial-gradient(ellipse at 88% 30%,#650d1b 0,transparent 42%),linear-gradient(145deg,#a5162c 0%,#850f23 48%,#570817 100%);background-attachment:fixed}
+body:before,body:after{content:"";position:fixed;inset:-18% 0 0;pointer-events:none;z-index:19;opacity:.62;background-image:radial-gradient(3px 3px at 30px 40px,#fff 98%,transparent),radial-gradient(2px 2px at 110px 150px,#fff 98%,transparent),radial-gradient(3px 3px at 210px 90px,#fff 98%,transparent),radial-gradient(2px 2px at 310px 210px,#fff 98%,transparent),radial-gradient(2px 2px at 410px 65px,#fff 98%,transparent),radial-gradient(3px 3px at 510px 175px,#fff 98%,transparent);background-size:560px 280px;animation:winterSnow 15s linear infinite}
+body:after{opacity:.34;background-size:390px 220px;background-position:90px 40px;filter:blur(1px);animation-duration:23s;animation-direction:reverse}
+@keyframes winterSnow{from{transform:translate3d(0,-4%,0)}to{transform:translate3d(-3%,22%,0)}}
+.announcement{background:#4b0712;color:#fff5f1;border-bottom:1px solid #ffffff20}.announcement b{color:#ffe0a8}
+header{background:#760d20ef;border-bottom:1px solid #ffffff25;box-shadow:0 8px 30px #39000b24}
+.brand{color:#fff8f6}.brand em{color:#ffd4c9}.brand i{background:#f8d9d0;color:#8f1024}
+nav{color:#ffe8e5}nav a:hover{color:#fff}nav a:after{background:#ffe0a8}
+.search,.icon-btn{background:#fff8f4;color:#781024;border-color:#f3c6c5}.search input{color:#53101b}.search input::placeholder{color:#98747a}.icon-btn:hover{background:#ffd8d5;color:#650d1b}
+.hero-panel{border:1px solid #ffffff35;box-shadow:0 28px 75px #38000b70}
+.hero-panel:before{background:linear-gradient(90deg,#360711ed 0%,#510b19c9 47%,#510b1915 100%),url("https://images.unsplash.com/photo-1517299321609-52687d1bc55a?auto=format&fit=crop&w=1800&q=88") center/cover}
+.eyebrow,.kicker{color:#ffe0a8}.hero h1 span{color:#ffd2c7}.hero p,.hero-note{color:#ffe8e3}
+.primary{background:#ffe0a8;color:#64101c}.primary:hover{background:#fff2d8;color:#4d0713}
+.benefit{border-color:#ffffff35}.benefit i,.category i{background:#fff0eb;color:#9b1930}.benefit strong{color:#fff8f6}.benefit small{color:#f2c9c8}
+.section h2{color:#fff8f6}.sub{color:#f3d1d0}.link{color:#ffe0a8}
+.category,.product,.review{background:#fff8f4;color:#39101a;border-color:#f5d2ce;box-shadow:0 12px 32px #4a07152b}
+.category:hover,.product:hover,.review:hover{border-color:#ffe0a8;box-shadow:0 20px 45px #3c06175c}
+.category strong,.product .name,.review .person{color:#39101a}.category small,.cat,.rating span,.review blockquote{color:#82636a}
+.filter,.sort{background:#fff8f4;color:#64101c;border-color:#f5d2ce}.filter.active,.filter:hover{background:#4b0712;color:#fff8f4;border-color:#4b0712}
+.add{background:#fae9e4;color:#701023;border-color:#efc9c4}.add:hover{background:#741025;color:#fff;border-color:#741025}
+.tag{background:#fff4df;color:#6b1724}.tag.sale{background:#741025;color:#fff}.wish{background:#fff8f4;color:#8f1024}.wish.on{color:#d52c48}
+.editorial-card{box-shadow:0 16px 42px #3d071a55}
+.deal{background:linear-gradient(135deg,#fff0e8,#f6d5cf);color:#45101a;box-shadow:0 18px 48px #3b061a44}
+.deal-copy h2,.deal-price{color:#45101a}.deal-copy p{color:#76535a}.deal .kicker{color:#9b1930}.time{background:#fffaf5;color:#64101c}.deal-photo{min-height:300px}
+.stars{color:#c78332}.review blockquote{color:#6c5258}
+.newsletter{background:linear-gradient(115deg,#4c0713,#650d1b 58%,#8e172d);border:1px solid #ffffff35;box-shadow:0 20px 55px #3c061a55}.newsletter p{color:#f0c9c9}
+.newsletter input{background:#fff8f4;color:#47101a;border-color:#f4d4cf}.newsletter input::placeholder{color:#98747a}
+footer{color:#fff5f1}.footer-about p,.footer-col a,.footer-bottom{color:#f0c9c9}.footer-col a:hover{color:#ffe0a8}.footer-bottom{border-color:#ffffff35}
+.toast{background:#fff5ed;color:#64101c;border:1px solid #f5d2ce}.empty{background:#fff8f4;color:#6c5258;border-color:#f5d2ce}
+html[data-theme="dark"] body{background:radial-gradient(ellipse at 12% 8%,#a72b40 0,transparent 38%),linear-gradient(145deg,#710b20,#3e0612)}
+html[data-theme="dark"] header{background:#4d0714ed}
+html[data-theme="dark"] .category,html[data-theme="dark"] .product,html[data-theme="dark"] .review,html[data-theme="dark"] .filter,html[data-theme="dark"] .sort{background:#fff8f4;color:#39101a;border-color:#f5d2ce}
+html[data-theme="dark"] .category strong,html[data-theme="dark"] .product .name,html[data-theme="dark"] .review .person{color:#39101a}
+html[data-theme="dark"] .category small,html[data-theme="dark"] .cat,html[data-theme="dark"] .rating span{color:#82636a}
+html[data-theme="dark"] .add{background:#fae9e4;color:#701023}
+html[data-theme="dark"] .filter.active{background:#4b0712;color:#fff8f4}
+@media(max-width:720px){.hero-panel:before{background:linear-gradient(90deg,#360711ef,#510b1977),url("https://images.unsplash.com/photo-1517299321609-52687d1bc55a?auto=format&fit=crop&w=1000&q=85") center/cover}.deal-photo{min-height:230px}.mobile-nav{background:#650d1b;border-color:#ffffff30}.mobile-nav a{color:#fff8f6}}
+@media(prefers-reduced-motion:reduce){body:before,body:after{animation:none}}
