@@ -64,7 +64,7 @@ html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 <link rel="stylesheet" href="premium-ui.css">
 </head>
 <body>
-<div class="announcement" style="font-size:13px;font-weight:900;letter-spacing:.08em;padding:12px 14px">🎉 <b style="font-weight:900;color:#f3c77d">50% FLAT OFF</b> ON YOUR FIRST ORDER — SHOP NOW!</div>
+<div class="announcement" style="background:linear-gradient(90deg,#6b0f1b 0%,#d62839 48%,#7b2cbf 100%);color:#fff;text-align:center;padding:13px 14px;font-family:Manrope,'DM Sans',sans-serif;font-size:clamp(12px,2vw,16px);font-weight:900;letter-spacing:.07em;text-shadow:0 2px 5px #0005;box-shadow:0 3px 12px #7b2cbf44">🎉🔥 <span style="color:#ffe66d;font-size:1.2em;font-weight:900">100% FLAT OFF</span> 💥 ON YOUR FIRST ORDER 🛍️✨ <span style="color:#fff;font-weight:900">GRAB IT NOW!</span> 🚀</div>
 <header><div class="container header">
 <button class="icon-btn menu" id="menuToggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
 <a class="brand" href="#top"><i class="fa-solid fa-n"></i><span>Nexus<em>Shop.</em></span></a>
