@@ -64,7 +64,7 @@ html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 <link rel="stylesheet" href="premium-ui.css">
 </head>
 <body>
-<div class="announcement">❄ WINTER WONDERLAND SALE — <b>COZY FINDS & FESTIVE DEALS</b> — FREE SHIPPING</div>
+<div class="announcement" style="font-size:13px;font-weight:900;letter-spacing:.08em;padding:12px 14px">🎉 <b style="font-weight:900;color:#f3c77d">50% FLAT OFF</b> ON YOUR FIRST ORDER — SHOP NOW!</div>
 <header><div class="container header">
 <button class="icon-btn menu" id="menuToggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
 <a class="brand" href="#top"><i class="fa-solid fa-n"></i><span>Nexus<em>Shop.</em></span></a>
